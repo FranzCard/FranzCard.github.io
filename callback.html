@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Tesla sign-in code</title>
+</head>
+<body>
+  <h1>Tesla sign-in code</h1>
+  <p>Copy the full address from the browser's address bar and paste it into the terminal on the Grok Bot computer. Do not paste it into chat.</p>
+  <p>This page only displays the values below. It does not send them anywhere.</p>
+  <pre id="code">code: (missing)</pre>
+  <pre id="state">state: (missing)</pre>
+  <pre id="url">callback URL: (missing)</pre>
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      document.getElementById("code").textContent = "code: " + (params.get("code") || "(missing)");
+      document.getElementById("state").textContent = "state: " + (params.get("state") || "(missing)");
+      document.getElementById("url").textContent = "callback URL: " + window.location.href;
+    })();
+  </script>
+</body>
+</html>
